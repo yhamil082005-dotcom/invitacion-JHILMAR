@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mi Graduación · Jhilmar Alex Nina Calani</title>
+<meta property="og:title" content="Quedas invitado a mi graduación">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,600&display=swap">
+<style>
+:root{--navy:#0b1f5c;--navy2:#13307f;--gold:#c8962e;--gold2:#f0d27a;--cream:#fffdf7;
+  --cinzel:"Cinzel",Georgia,serif;--script:"Great Vibes","Brush Script MT",cursive;--serif:"Cormorant Garamond",Georgia,serif}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:#e9e6df;font-family:var(--serif);color:var(--navy);-webkit-font-smoothing:antialiased}
+.wrap{max-width:480px;margin:0 auto;background:var(--cream);box-shadow:0 0 40px rgba(0,0,0,.25);overflow:hidden}
+.gold{background:linear-gradient(180deg,var(--gold2),var(--gold) 55%,#9a6f17);-webkit-background-clip:text;background-clip:text;color:transparent}
+section{position:relative;text-align:center;padding:36px 22px 70px}
+.deco::before,.deco::after{content:"";position:absolute;bottom:-60px;width:62%;height:130px;background:var(--navy);border-radius:50%;border-top:4px solid var(--gold);z-index:0}
+.deco::before{left:-22%;transform:rotate(8deg)}
+.deco::after{right:-22%;transform:rotate(-8deg)}
+.confetti{background-image:radial-gradient(circle,var(--gold2) 2px,transparent 3px),radial-gradient(circle,var(--gold) 1.5px,transparent 2.5px);background-size:70px 90px,110px 70px;background-position:0 0,35px 40px}
+section>*{position:relative;z-index:1}
+svg.cap{width:110px;display:block;margin:0 auto 10px}
+
+.acto-title{font-family:var(--script);font-weight:400;font-size:46px;line-height:1.05;margin:0 0 18px}
+.flyer{background:radial-gradient(circle at 50% 0,#17368f,var(--navy) 60%,#06133a);color:#fff;border:3px solid var(--gold);outline:2px solid var(--navy);outline-offset:-9px;border-radius:6px;padding:26px 18px 30px;margin-bottom:14px}
+.flyer small{font-family:var(--cinzel);font-size:13px;letter-spacing:.12em;display:block}
+.flyer .col{font-family:var(--cinzel);font-weight:700;font-size:21px;margin:2px 0 14px}
+.flyer .big{font-family:var(--script);font-size:50px;line-height:1;margin:0}
+.flyer .promo{font-family:var(--cinzel);font-weight:700;font-size:26px;letter-spacing:.06em;border:2px solid var(--gold);border-radius:30px;display:inline-block;padding:2px 22px;margin:12px 0}
+.flyer p{margin:0}
+.flyer .quote{font-style:italic;font-size:19px;margin:6px 0 12px;color:var(--gold2)}
+.flyer .cursos{font-family:var(--cinzel);font-size:13px;letter-spacing:.1em;line-height:1.7}
+.flyer.txt{padding:26px 20px;font-size:17px;line-height:1.5}
+.flyer.txt h3{font-family:var(--script);font-weight:400;font-size:44px;margin:0 0 6px;color:var(--gold2)}
+.flyer.txt .acto{font-family:var(--script);font-size:34px;color:#8fc4ff;line-height:1.1}
+.flyer.txt b{color:var(--gold2)}
+.prog{text-align:left;font-size:16px;line-height:1.35;padding-left:0;list-style:none;counter-reset:n;margin:10px 0 0}
+.prog li{counter-increment:n;padding:5px 0 5px 34px;position:relative;border-bottom:1px solid rgba(240,210,122,.25)}
+.prog li::before{content:counter(n) ".";position:absolute;left:0;color:var(--gold2);font-family:var(--cinzel);font-size:14px;top:7px}
+.mensaje{font-family:var(--script);font-size:32px;line-height:1.2;margin:26px 8px 10px}
+.arrow{width:70px;margin:0 auto;display:block;animation:bob 1.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(10px)}}
+
+.q{font-family:var(--cinzel);font-weight:700;font-size:13px;letter-spacing:.1em;margin:0}
+h1{font-family:var(--cinzel);font-weight:700;font-size:44px;margin:6px 0 16px;line-height:1}
+.frame{width:170px;margin:0 auto 16px;padding:7px;border-radius:90px 90px 14px 14px;background:linear-gradient(135deg,var(--gold2),var(--gold),#8a6212);box-shadow:0 6px 16px rgba(0,0,0,.25)}
+.frame img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:84px 84px 8px 8px;background:#dfe5f5}
+.honor{font-family:var(--cinzel);font-weight:700;font-size:17px;letter-spacing:.08em;margin:0}
+.nombre{font-family:var(--cinzel);font-style:italic;font-weight:700;font-size:25px;line-height:1.25;margin:6px 0 16px}
+.mes{font-family:var(--cinzel);font-size:18px;letter-spacing:.14em;margin:0}
+.fila{display:flex;justify-content:center;align-items:center;gap:14px;border-top:2px solid var(--gold);border-bottom:2px solid var(--gold);padding:4px 10px;margin:6px auto;max-width:340px;font-family:var(--cinzel);font-weight:700}
+.fila .d{font-size:21px}.fila .n{font-size:42px;line-height:1}.fila .h{font-size:21px}
+.anio{font-family:var(--cinzel);font-size:20px;font-weight:700;margin:0}
+
+.pin{width:150px;height:150px;border-radius:34px;background:#b9dcff;margin:12px auto;display:grid;place-items:center;transition:transform .2s;box-shadow:0 6px 16px rgba(0,0,0,.15)}
+.pin:hover{transform:scale(1.05)}.pin svg{width:80px}
+.pulsa{font-family:var(--cinzel);font-weight:700;font-size:13px;letter-spacing:.06em;margin:6px 0 14px}
+.mapa{display:block;width:100%;max-width:330px;margin:0 auto 14px;border-radius:28px;border:3px solid var(--gold);overflow:hidden}
+.mapa img{display:block;width:100%;height:170px;object-fit:cover}
+.dir{font-family:var(--cinzel);font-weight:700;font-size:15px;line-height:1.5;margin:0}
+
+.queda{font-family:var(--cinzel);font-weight:700;font-size:28px;margin:6px 0 14px}
+.cd{display:flex;justify-content:center;align-items:flex-start;gap:4px;font-family:var(--cinzel);font-weight:700}
+.cd div{min-width:62px}.cd b{display:block;font-size:44px;line-height:1}.cd small{font-size:11px;letter-spacing:.1em}
+.cd i{font-style:normal;font-size:40px;line-height:1}
+.cd .s{color:#d11}
+.pie{font-family:var(--script);font-size:30px;margin:22px 0 0}
+@media (prefers-reduced-motion:reduce){.arrow{animation:none}}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<!-- PARTE 1: ACTO DE GRADUACIÓN -->
+<section class="confetti" style="padding-bottom:30px">
+  <h2 class="acto-title gold">ACTO DE<br>GRADUACIÓN</h2>
+
+  <div class="flyer">
+    <small>UNIDAD EDUCATIVA</small>
+    <p class="col gold">“GRAN BRETAÑA MAÑANA”</p>
+    <p class="big gold">Solemne Acto</p>
+    <p class="big gold" style="font-size:40px">de Graduación</p>
+    <div class="promo gold">PROMO 2026</div>
+    <p class="quote">Nacidos para hacer historia</p>
+    <p class="cursos">SEXTO DE SECUNDARIA “A”<br>SEXTO DE SECUNDARIA “B”<br>SEXTO DE SECUNDARIA “C”<br>SEXTO DE SECUNDARIA “D”</p>
+  </div>
+
+  <div class="flyer txt">
+    <h3>Invitación</h3>
+    <p>La Dirección, los Asesores, Padres de Familia y Estudiantes de la Promoción 2026 de la Unidad Educativa “GRAN BRETAÑA MAÑANA” tienen el grato honor de invitarles a presenciar el:</p>
+    <p class="acto" style="margin:8px 0 0">Solemne Acto de Graduación</p>
+    <p style="font-family:var(--script);font-size:30px;color:var(--gold2)">Promoción 2026</p>
+    <p style="font-family:var(--cinzel);font-size:13px;letter-spacing:.08em;margin-bottom:12px">“NACIDOS PARA HACER HISTORIA”</p>
+    <p>El acto se llevará a cabo el día <b>viernes 11 de diciembre de 2026</b>, a horas <b>08:30 a.m.</b>, en instalaciones de nuestra Unidad Educativa, ubicada en la calle Pascas y Balboa, zona Los Andes.</p>
+    <p style="margin-top:10px;font-style:italic">Con especial aprecio, agradecemos su gentil asistencia.</p>
+    <p style="margin-top:4px">El Alto, diciembre de 2026.</p>
+  </div>
+
+  <div class="flyer txt">
+    <h3>Programa</h3>
+    <ol class="prog">
+      <li>Ingreso de los estandartes a cargo de la banda</li>
+      <li>Ingreso del personal docente e invitados</li>
+      <li>Ingreso de los asesores de la promoción</li>
+      <li>Ingreso de los bachilleres</li>
+      <li>Himno Nacional</li>
+      <li>Palabras de bienvenida a cargo del director</li>
+      <li>Himno al colegio Gran Bretaña Mañana</li>
+      <li>Palabras de agradecimiento a cargo de la promoción 2026</li>
+      <li>Expresiones de despedida por la promoción</li>
+      <li>Entrega del incentivo “Bachiller destacado”</li>
+      <li>Himno especial</li>
+      <li>Transición del estandarte a los estudiantes</li>
+      <li>Palabras del director</li>
+      <li>Canción de despedida a cargo de los estudiantes</li>
+      <li>Retiro de los estudiantes</li>
+      <li>Brindis de honor a cargo del director</li>
+      <li>Desconcentración</li>
+    </ol>
+  </div>
+
+  <p class="mensaje gold">Después del acto formal de graduación, me gustaría compartir un momento especial junto a mi familia y seres queridos.</p>
+  <svg class="arrow" viewBox="0 0 80 90" aria-hidden="true"><path d="M28 2h24v38h20L40 86 8 40h20z" fill="#5db4ff" stroke="#1d6fd0" stroke-width="3" stroke-linejoin="round"/></svg>
+</section>
+
+<!-- PARTE 2: INVITACIÓN PERSONAL -->
+<section class="deco confetti">
+  <svg class="cap" viewBox="0 0 100 70" aria-hidden="true">
+    <polygon points="50,6 96,26 50,46 4,26" fill="#0b1f5c" stroke="#c8962e" stroke-width="2"/>
+    <path d="M24 36v16c0 7 12 12 26 12s26-5 26-12V36L50 48z" fill="#13307f"/>
+    <line x1="90" y1="29" x2="90" y2="54" stroke="#c8962e" stroke-width="2.5"/><circle cx="90" cy="57" r="4" fill="#c8962e"/>
+  </svg>
+  <p class="q">QUEDAS INVITADO A MI</p>
+  <h1 class="gold">GRADUACIÓN</h1>
+  <div class="frame"><img src="img/foto.jpg" alt="Foto del graduado"></div>
+  <p class="honor">EN HONOR A</p>
+  <p class="nombre gold">JHILMAR ALEX<br>NINA CALANI</p>
+  <p class="mes">DICIEMBRE</p>
+  <div class="fila"><span class="d">VIERNES</span><span class="n gold">11</span><span class="h">15:00 pm</span></div>
+  <p class="anio gold">2026</p>
+</section>
+
+<section class="deco">
+  <svg class="cap" viewBox="0 0 100 70" aria-hidden="true">
+    <polygon points="50,6 96,26 50,46 4,26" fill="#0b1f5c" stroke="#c8962e" stroke-width="2"/>
+    <path d="M24 36v16c0 7 12 12 26 12s26-5 26-12V36L50 48z" fill="#13307f"/>
+    <line x1="90" y1="29" x2="90" y2="54" stroke="#c8962e" stroke-width="2.5"/><circle cx="90" cy="57" r="4" fill="#c8962e"/>
+  </svg>
+  <h1 style="font-size:30px;margin-bottom:4px">TE ESPERO EN</h1>
+  <a class="pin" id="mapLink" target="_blank" rel="noopener" aria-label="Abrir ubicación en Google Maps" href="#">
+    <svg viewBox="0 0 64 64"><path d="M32 4C20.4 4 11 13.2 11 24.6 11 40 32 60 32 60s21-20 21-35.4C53 13.2 43.6 4 32 4z" fill="#fff"/><circle cx="32" cy="24" r="8" fill="#b9dcff"/></svg>
+  </a>
+  <p class="pulsa">PULSA EL ÍCONO PARA VER LA UBICACIÓN</p>
+  <a class="mapa" id="mapLink2" target="_blank" rel="noopener" href="#"><img src="img/mapa.jpg" alt="Mapa de la ubicación"></a>
+  <p class="dir">Z/ LOS ANDES<br>C/ 27 DE NOV.<br>A UNA CUADRA DEL COLEGIO<br>GRAN BRETAÑA<br>N° 555 · GARAJE PLOMO</p>
+</section>
+
+<section class="deco" style="padding-bottom:90px">
+  <svg class="cap" viewBox="0 0 100 70" aria-hidden="true">
+    <polygon points="50,6 96,26 50,46 4,26" fill="#0b1f5c" stroke="#c8962e" stroke-width="2"/>
+    <path d="M24 36v16c0 7 12 12 26 12s26-5 26-12V36L50 48z" fill="#13307f"/>
+    <line x1="90" y1="29" x2="90" y2="54" stroke="#c8962e" stroke-width="2.5"/><circle cx="90" cy="57" r="4" fill="#c8962e"/>
+  </svg>
+  <p class="queda">QUEDAN 😮</p>
+  <div class="cd" aria-label="Cuenta regresiva">
+    <div><b id="d">0</b><small>DÍAS</small></div><i>:</i>
+    <div><b id="h">00</b><small>HORAS</small></div><i>:</i>
+    <div><b id="m">00</b><small>MIN</small></div><i>:</i>
+    <div class="s"><b id="s">00</b><small>SEG</small></div>
+  </div>
+  <p class="pie gold">¡Te espero!</p>
+</section>
+
+</div>
+<script>
+// ======= EDITA AQUÍ =======
+var FECHA="2026-12-11T15:00:00-04:00";
+var DIRECCION="Calle 27 de Noviembre, Zona Los Andes, El Alto, Bolivia";
+var LINK_MAPA=""; // pega aquí el link exacto de Google Maps (opcional)
+// ==========================
+var url=LINK_MAPA||"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(DIRECCION);
+document.getElementById("mapLink").href=url;
+document.getElementById("mapLink2").href=url;
+function p(n){return String(n).padStart(2,"0")}
+function tick(){
+  var t=Math.max(0,Math.floor((new Date(FECHA)-new Date())/1000));
+  document.getElementById("d").textContent=Math.floor(t/86400);
+  document.getElementById("h").textContent=p(Math.floor(t%86400/3600));
+  document.getElementById("m").textContent=p(Math.floor(t%3600/60));
+  document.getElementById("s").textContent=p(t%60);
+}
+tick();setInterval(tick,1000);
+</script>
+</body>
+</html>
